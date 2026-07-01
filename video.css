@@ -1,0 +1,70 @@
+
+    .thumbnail {
+width: 100%;
+ 
+border-width: 2px;
+
+
+ }
+
+
+ 
+ .video-info-grid {
+  display: grid;
+grid-template-columns:50px 1fr ;
+
+ }
+
+
+ .profile-picture {
+  width: 36px;
+  border-radius: 50px;
+ 
+ }
+ .video-title {
+  margin-top: 0; 
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  margin-bottom: 10 px;
+  margin-left: 10px;
+ }
+
+ .thumbnail-row {
+  margin-bottom: 12px;
+  position: relative;
+ }
+ .video-author {
+font-size: 12px;
+ color: rgba(47, 46, 46, 0.676);
+ margin-bottom: 4px;
+ margin-left: 10px;
+
+ }
+ .video-stats {
+  color: rgba(47, 46, 46, 0.676);
+  margin-left: 10px;
+  font-size: 12px;
+ }
+ .video-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr ;
+  column-gap: 16px;
+  row-gap: 40px;
+ }
+ .video-time {
+background-color: black;
+color: white;
+position: absolute;
+bottom: 8px;
+right: 5px;
+ font-size: 14px;
+ font-weight: 500;
+padding-left: 2px;
+padding-right: 2px;
+padding-bottom: 4px;
+padding-top: 4px;
+border-radius: 2px;
+font-family: roboto,arial;
+ }
+  
